@@ -12,4 +12,4 @@ I'm a 3rd-year Honours BSc Computer Science student at York University, working 
 Build practical security projects and land a cybersecurity internship for Summer 2027.
 
 ## Projects
-Coming soon — first project loading...
+- [Password Strength Checker](https://github.com/Creda27/password-strength-checker) — Python tool that checks password strength (in progress)
