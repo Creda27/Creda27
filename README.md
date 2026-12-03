@@ -9,7 +9,7 @@ I'm a 3rd-year Honours BSc Computer Science student at York University, working 
 - Python for security tools
 
 ## Goal
-Build practical security projects and land a cybersecurity internship for Summer 2027.
+I'm building personal mini projects as part of my cybersecurity journey, to get properly comfortable with how security works by actually doing it. The aim is to really learn and keep getting better, with a cybersecurity internship in Summer 2027 as one step along the way.
 
 ## Projects
 - [Password Strength Checker](https://github.com/Creda27/password-strength-checker) — Python tool that checks password strength (done)
